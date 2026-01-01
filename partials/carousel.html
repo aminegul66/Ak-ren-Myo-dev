@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slider</title>
+  <link rel="stylesheet" href="../sitiller/genel.css">
+  <link rel="stylesheet" href="../sitiller/carousel.css">
+</head>
+
+<body style="background:black">
+
+<div class="slideshow-container">
+
+    <div class="mySlides fade">
+        <img src="../images/slide1.webp" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <img src="../images/slide2.webp" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <img src="../images/slide3.webp" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <img src="../images/slide4.webp" style="width:100%">
+    </div>
+
+    <div class="mySlides fade">
+        <img src="../images/slide5.webp" style="width:100%">
+    </div>
+
+    <div class="previous btn" onclick="plusSlides(-1)">
+        <i class="fa fa-angle-left"></i>
+    </div>
+    <div class="next btn" onclick="plusSlides(1)">
+        <i class="fa fa-angle-right"></i>
+    </div>
+</div>
+
+<!-- Dotlar -->
+<div id="buttonContainer">
+        <span class="cr-button dot" onclick="currentSlide(1)"></span>
+        <span class="cr-button dot" onclick="currentSlide(2)"></span>
+        <span class="cr-button dot" onclick="currentSlide(3)"></span>
+        <span class="cr-button dot" onclick="currentSlide(4)"></span>
+        <span class="cr-button dot" onclick="currentSlide(5)"></span>
+    </div>
+
+<script src="../scripts/carousel.js"></script>
+</body>
+</html>

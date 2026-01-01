@@ -1,0 +1,103 @@
+:root{
+    --btnColor: #888;
+    --btnHover: #fff;
+    --btnActivated: #fff;
+    --btnActivatedHover: #ddd;
+    --btnSize: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.slideshow-container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.mySlides {
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.previous,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.previous { left: 0; }
+.next { right: 0; }
+
+.btn {
+    width: 50px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5em;
+    cursor: pointer;
+}
+
+i{
+    color: var(--btnColor);
+    transition: all 0.4s;
+}
+
+i:hover{
+    color: var(--btnHover);
+}
+
+#buttonContainer{
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    z-index: 10;
+}
+
+.cr-button{
+    background-color: var(--btnColor);
+    width: var(--btnSize);
+    height: var(--btnSize);
+    border-radius: 50%;
+    transition: all 0.4s;
+    cursor: pointer;
+}
+
+.cr-button:hover{
+    background-color: var(--btnHover);
+}
+
+.selected{
+    background-color: var(--btnActivated);
+}
+
+.selected:hover{
+    background-color: var(--btnActivatedHover);
+}
+
+.fade {
+    animation: fadeEffect 0.8s;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.4 }
+    to { opacity: 1 }
+}

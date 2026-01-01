@@ -1,0 +1,122 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: var(--background);
+    font-family: var(--font);
+}
+
+iframe{
+    width: 100%;
+    border:none;
+    margin-top:-4px;
+}
+
+#topnav{
+    position: relative;
+    z-index: 99;
+}
+
+.container{
+    width: var(--pageWidth);
+    margin-inline: auto;
+    border: var(--pageBorder);
+}
+
+.banner{background-color: var(--bannerBg)}
+.banner h1 {color:var(--bannerTitle)}
+.banner h3 {color:var(--bannerSubTitle)}
+.content{
+    background:var(--contentBg);
+    position: relative;
+    z-index:88;
+    top:-200px;
+    text-align: var(--textAlign);
+    font-size: var(--fontSize);
+    padding:var( --contentPadding);
+    margin-bottom: -200px;
+}
+
+.content ul{
+    padding: var(--listPading);
+    margin: var(--listMargin);
+    list-style-type: var(--listStyle);
+    list-style-position: inside;
+}
+.flex{
+    padding: 12px;
+    display: flex;
+    gap:5px;
+    flex-wrap: nowrap;
+}
+.content > img{
+    width: 20%;
+    border: var(--imgBorder);
+    border-radius: var(--imgRadius);
+}
+.content .right{
+    float:left;
+    margin-right: var(--imgMargin);
+}
+.content .left{
+    float: right;
+    margin-left: var(--imgMargin);
+}
+
+.logo{width:10%}
+.list {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+.card{
+    display: block;
+    background:var(--cardBg);
+    width: var(--cardWidth);
+    padding:12px;
+    border:1px solid black;
+    border-radius: 20px;
+}
+.card h2 {color:var(--cardText)}
+.card:hover{background-color: var(--cardHover)}
+.card > img {
+    width: 100%;
+    border-radius: 8px;
+}
+.info{text-align: center;}
+label{font-size: 0.8em;}
+
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+textarea {min-height: 200px;}
+
+table{
+    border-collapse: collapse; 
+    width: 70%; 
+    height: 393.8px; 
+    margin-left: 0px; 
+    border: 1px solid rgb(0, 0, 0); 
+    margin-right: auto;
+}
+
+table td {text-align: center;}
+
+.tel-tablo {
+    border:1px solid black;
+}
+.text-center{text-align: center}
+.text-left{text-align: left}
+.tel-tablo tr:nth-child(odd){
+    background-color: #9393e4;
+}

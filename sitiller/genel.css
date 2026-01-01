@@ -1,0 +1,58 @@
+:root {
+    --background: #fff;
+    --font: Arial, Helvetica, sans-serif;
+    --pageWidth:80%;
+    --pageBorder:1px solid #000;
+
+    --bannerBg: #c714c3;
+    --bannerTitle: #000;
+    --bannerSubTitle: #d5b825;
+
+    --navbarBg: #090909;
+    --navbarPadding: 24px;
+    --linkColor: #fff;
+    --linkSize: 1.2em;
+    --linkWeight: 500; 
+    --linkAlign: start;
+    --linkHoverBg: #ffd500;
+    --linkHoverColor: #000;
+
+    --btnColor: #ccc;
+    --btnHover: #aaa;
+    --btnActivated: #ffd500;
+    --btnActivatedHover: #000000;
+    --btnSize: 15px;
+    --imageWidth: 100%;
+
+    --contentPadding: 24px;
+    --contentBg:#fff;
+    --textColor: #000;
+    --fontSize: 1.2em;
+    --textAlign: justify;
+    --listStyle: square;
+    --listPadding: 8px;
+    --listMargin: 8px;
+
+    --imgBorder: 1px solid #000;
+    --imgRadius: 6px;
+    --imgMargin: 12px;
+
+    --footerHalfBg:#000;
+    --footerOtherHalfBg:#ffd500;
+    --footerLink: #ccc;
+    --footerTitle: #fff;
+
+    --homeBg: #fff;
+    --personalBg: #fff;
+    --aboutBg:#fff;
+    --studentBg: #fff;
+    --computerBg:#fff;
+    --electronicBg: #fff;
+    --financeBg: #fff;
+    --accountingBg:#fff; 
+    --examsBg: #fff;
+    --cardBg:#fff;
+    --cardHover:#ddd;
+    --cardText:#000;
+    --cardWidth:25%;
+}
